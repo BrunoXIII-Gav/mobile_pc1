@@ -31,33 +31,12 @@
             android:text="Año bisiesto" />
 
         <TextView
-            android:id="@+id/tvMessageBisiesto"
+            android:id="@+id/tvFecha"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:textSize="50sp"
-            android:paddingBottom="10dp"
-            />
-
-        <EditText
-            android:id="@+id/tvEntryDia"
-            android:layout_width="128dp"
-            android:layout_height="wrap_content"
-            android:paddingBottom="10dp"
-            android:hint="dia"/>
-
-        <EditText
-            android:id="@+id/tvEntryMes"
-            android:layout_width="128dp"
-            android:layout_height="wrap_content"
-            android:paddingBottom="10dp"
-            android:hint="mes"/>
-
-        <EditText
-            android:id="@+id/tvEntryAnio"
-            android:layout_width="128dp"
-            android:layout_height="wrap_content"
-            android:paddingBottom="10dp"
-            android:hint="año"/>
+            android:text="Fecha actual"
+            android:textSize="18sp"
+            android:layout_marginTop="16dp" />
 
         <TextView
             android:id="@+id/tvOutputBisiesto"
